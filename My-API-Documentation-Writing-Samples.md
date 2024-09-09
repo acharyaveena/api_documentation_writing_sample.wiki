@@ -1,5 +1,14 @@
 This is the technical writing portfolio of Veena Acharya.
 
 # Sample Stripe API Documentation
+
 ## Introduction
-The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). Our API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
+The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer). The API has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
+
+## Sample Audience
+This API can be used for the finance management of online stores.
+
+## How to Connect to the Stripe API
+To connect to the Stripe API, you need to use the https://api.stripe.com base URL. You also need to register for an account on stripe.com, to be able to get full access.
+
+## How to Authenticate the Stripe API
