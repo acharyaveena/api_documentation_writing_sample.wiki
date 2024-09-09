@@ -32,3 +32,32 @@ You can use the balance request to find out what is the amount available on a cr
 `GET`operation is possible for this request.
 Endpoint for this operation is -
 `{{baseUrl}}/v1/balance`
+
+#### Responses:
+This request returns a response code of 200 OK 
+
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "usd",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `]`
+`}`
+
+#### Parameters:
+`parameter 1` - name, type, mandatory/optional;
